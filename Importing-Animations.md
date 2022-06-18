@@ -30,7 +30,7 @@ Here's a brief explanation on the options:
 
 - **Is Auth/Hact**: If the GMT you're importing comes from the `auth` or `hact` folders/pars in the game, then you should enable this option. Otherwise (if the GMT is from `motion` folder or somewhere else), keep it disabled. It affects how `vector_c_n` is merged, and is required to be correct according to the origin of the GMT in order to properly import the animation.
 
-For a more detailed explanation on these options, check the [[Addon Options]] article.
+You can check the [[Addon Options]] article for alternate descriptions of these options.
 
 After changing the options, click the `Import Yakuza GMT` button at the bottom of the window, and the animation will be imported.
 
