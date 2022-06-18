@@ -19,7 +19,7 @@ From this panel, you can edit the pattern indices for the current frame for each
 ![image](https://user-images.githubusercontent.com/52977072/174454793-6bbf6398-54f5-4121-93af-21dbd417feda.png)
 
 
-## GMT Pattern Indices
+## GMT pattern indices
 Here is a list of pattern indices that can be used for animating patterns:
 
 <img src="https://user-images.githubusercontent.com/52977072/174454365-f8c225a0-ec4a-46ec-889d-2b7d78a032d8.png" alt="image" width="300"/>
