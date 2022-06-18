@@ -7,7 +7,7 @@ Patterns are a set of poses that are used to make animation easier. They are usu
 
 Patterns work by defining (at least) two keyframes on the timeline of the animation. Each keyframe contains an index of the pose it represents. When the animation plays in the game, the pose of the first keyframe will be applied on the model, and then as the animation plays, the pose will be *interpolated* (progressively changed) into the pose of the next keyframe. Once it reaches that keyframe, it will look exactly like that keyframe's pose. 
 
-This system was created so that some common animations (such as hand animations) can be easily reused without having to manually animate them for every GMT animation. Currently, patterns cannot be visually animated in Blender, so you won't see any difference while modifying them. They will load correctly in the game, however.
+This system was created so that some common animations (such as hand animations) can be easily reused without having to manually animate them for every GMT animation. Currently, patterns cannot be visually animated in Blender, so you won't see any difference while modifying them. They will animate correctly in the game, however.
 
 Currently, only hand patterns are supported by the addon. There is a lot of other pattern types that are unsupported, but they can still be imported, modified, and exported. However, since their usage is unknown, no info about them will be included in this article.
 
