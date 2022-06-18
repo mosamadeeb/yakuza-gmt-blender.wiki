@@ -6,5 +6,6 @@
   * [[Exporting Animations]]
     * [[Before exporting | Exporting-Animations#before-exporting]]
     * [[Exporting an animation to GMT | Exporting-Animations#exporting-an-animation-to-gmt]]
+  * [[Modifying Animation Patterns]]
   * [[Retargeting Yakuza Animations]]
   * [[Addon Options]]
