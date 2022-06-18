@@ -29,7 +29,7 @@ Here's a brief explanation on the options:
 
 - **Split Vector**: This option splits the animation from `center_c_n` bone and applies it to `vector_c_n`. This is needed in order for the animation to work properly in the game. You should keep it enabled at all times. Only disable it if you know what you're doing, and you have modified the `vector_c_n` bone animation manually.
 
-- **Is Auth/Hact**: If the GMT you're exporting will be used in the auth or hact folders/pars in the game, then you should enable this option. Otherwise, keep it disabled. It affects how `center_c_n` animation is split, and is required to be correct according to the target usage of the GMT in order from the exported animation to work properly.
+- **Is Auth/Hact**: If the GMT you're exporting will be used in the 'auth' or 'hact' folders/pars in the game, then you should enable this option. Otherwise, keep it disabled. It affects how `center_c_n` animation is split, and is required to be correct according to the target usage of the GMT in order from the exported animation to work properly.
 
 For a more detailed explanation on these options, check the [[Addon Options]] article.
 
