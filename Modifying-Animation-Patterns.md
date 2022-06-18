@@ -16,6 +16,8 @@ After selecting the pattern bone while in **Pose Mode**, you will be able to see
 
 From this panel, you can edit the pattern indices for the current frame for each hand. Opening the **[[GMT Pattern Indices | Modifying-Animation-Patterns#gmt-pattern-indices]]** sub-panel will display the indices of patterns that can be used with hands, as well as their names. You can use this list as a reference when modifying patterns.
 
+![image](https://user-images.githubusercontent.com/52977072/174454793-6bbf6398-54f5-4121-93af-21dbd417feda.png)
+
 
 ## GMT Pattern Indices
 Here is a list of pattern indices that can be used for animating patterns:
