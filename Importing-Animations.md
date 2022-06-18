@@ -1,0 +1,35 @@
+This article explains how to import GMT files to Blender.
+
+***
+
+## Before Importing
+Before importing GMTs, you should make sure you have a compatible armature in the scene. The armature should have the same bone names and hierarchy as the GMT animation you're importing.
+
+For that, you should use the [Yakuza GMD Blender addon](https://github.com/theturboturnip/yk_gmd_io/releases) and import a GMD model. The model you import should be from the same game as the GMT you want to import. Otherwise, there might be some issues with bone names/hierarchy that might break the animation.
+
+Don't worry, if you want to use a GMT with another kind of armature, you can [[retarget the animation to another armature|retargeting-yakuza-animations]], after importing the animation using the Yakuza GMD armature.
+
+***
+
+## Importing a GMT file
+The import dialog can be found in the File menu in Blender: `File -> Import -> Yakuza Animation (.gmt/.cmt)`
+
+After opening the dialog, browse for the GMT file you want to import and select it. Next, you should check the Import Options on the right side of the dialog, and change them according to the GMT you're importing:
+
+![image](https://user-images.githubusercontent.com/52977072/174430114-1c715b26-03f6-40fc-8b5e-133f82bfa182.png)
+
+**The addon will automatically detect the GMT version for you, so you don't need to select which game it is from.**
+
+Here's a brief explanation on the options:
+
+- **Target Armature**: The armature (existing in the scene) that the animation will be imported to. This is automatically chosen based on the armature that is currently selected in the scene, but it can be changed here. This affects how the animation works, so it's important that you use the correct armature (i.e. Yakuza 0 Kiryu armature for Yakuza 0/Kiwami Baka Mitai animation).
+
+- **Merge Vector**: This option merges the animation from `vector_c_n` bone to `center_c_n` to make it much simpler to modify the animation. You should keep it enabled at all times. Only disable it if you want to see the raw animation and *not* modify it at all.
+
+- **Is Auth/Hact**: If the GMT you're importing comes from the `auth` or `hact` folders/pars in the game, then you should enable this option. Otherwise (if the GMT is from `motion` folder or somewhere else), keep it disabled. It affects how `vector_c_n` is merged, and is required to be correct according to the origin of the GMT in order to properly import the animation.
+
+For a more detailed explanation on these options, check the [[Addon Options]] article.
+
+After changing the options, click the `Import Yakuza GMT` button at the bottom of the window, and the animation will be imported.
+
+Note that, after importing the GMT, the current scene frame will be reset to the beginning of the animation, and the frame range will be set to that of the GMT. This way, you can play the animation and it will loop again once it is over.
