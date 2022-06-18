@@ -2,6 +2,7 @@
   * [[Importing Animations]]
     * [[Before Importing | Importing-Animations#before-importing]]
     * [[Importing a GMT file | Importing-Animations#importing-a-gmt-file]]
+    * [[Importing a CMT file | Importing-Animations#importing-a-cmt-file]]
   * [[Exporting Animations]]
   * [[Retargeting Yakuza Animations]]
   * [[Addon Options]]
