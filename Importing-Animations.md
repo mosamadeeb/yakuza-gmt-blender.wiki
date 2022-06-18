@@ -7,7 +7,9 @@ Before importing GMTs, you should make sure you have a compatible armature in th
 
 For that, you should use the [Yakuza GMD Blender addon](https://github.com/theturboturnip/yk_gmd_io/releases) and import a GMD model. The model you import should be from the same game as the GMT you want to import. Otherwise, there might be some issues with bone names/hierarchy that might break the animation.
 
-Don't worry, if you want to use a GMT with another kind of armature, you can [[retarget the animation to another armature|retargeting-yakuza-animations]], after importing the animation using the Yakuza GMD armature.
+**When importing a GMD, you should NOT enable the "Load Animation Skeleton" option**. That option was only needed for the old GMT importer addon. This addon does not need that option enabled.
+
+Don't worry, if you want to use a GMT with another kind of armature, you can [[retarget the animation to another armature | retargeting-yakuza-animations]], after importing the animation using the Yakuza GMD armature.
 
 ***
 
