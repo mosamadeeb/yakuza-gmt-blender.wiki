@@ -12,7 +12,9 @@ If your animation has any drivers or anything that can be baked, make sure to ba
 ## Exporting an animation to GMT
 The import dialog can be found in the File menu in Blender: `File -> Export -> Yakuza Animation (.gmt)`
 
-After opening the dialog, browse to the directory you want to save the GMT file in, and choose a name for the file to be saved. Next, you should check the Export Options on the right side of the dialog, and change them according to the animation you're exporting:
+After opening the dialog, browse to the directory you want to save the GMT file in. If you're exporting an animation you imported before, the file name will be automatically set, otherwise you will have to choose a name for the file to be saved.
+
+Next, you should check the Export Options on the right side of the dialog, and change them according to the animation you're exporting:
 
 ![image](https://user-images.githubusercontent.com/52977072/174448260-33dc0a85-9305-4c3f-b1f5-b8a588d566d6.png)
 
@@ -31,6 +33,6 @@ Here's a brief explanation on the options:
 
 - **Is Auth/Hact**: If the GMT you're exporting will be used in the 'auth' or 'hact' folders/pars in the game, then you should enable this option. Otherwise, keep it disabled. It affects how `center_c_n` animation is split, and is required to be correct according to the target usage of the GMT in order from the exported animation to work properly.
 
-For a more detailed explanation on these options, check the [[Addon Options]] article.
+You can check the [[Addon Options]] article for alternate descriptions of these options.
 
 After changing the options, click the `Export Yakuza GMT` button at the bottom of the window, and the animation will be exported.
