@@ -1,4 +1,4 @@
-This article explains how to import GMT files to Blender.
+This article explains how to import Yakuza animations to Blender.
 
 ***
 
@@ -35,3 +35,10 @@ For a more detailed explanation on these options, check the [[Addon Options]] ar
 After changing the options, click the `Import Yakuza GMT` button at the bottom of the window, and the animation will be imported.
 
 Note that, after importing the GMT, the current scene frame will be reset to the beginning of the animation, and the frame range will be set to that of the GMT. This way, you can play the animation and it will loop again once it is over.
+
+***
+
+## Importing a CMT file
+This addon can also import CMT files, with some limitations. CMT is the format for camera animation. In order to import a CMT file, all you have to do is open the import dialog (same step as with GMTs) and select a CMT file. The import options do not matter at all for CMTs.
+
+After importing, the animation will applied on the camera in the scene. You should make sure a camera object exists in the scene before importing CMTs.
