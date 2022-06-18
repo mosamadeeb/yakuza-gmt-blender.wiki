@@ -36,6 +36,8 @@ After changing the options, click the `Import Yakuza GMT` button at the bottom o
 
 Note that, after importing the GMT, the current scene frame will be reset to the beginning of the animation, and the frame range will be set to that of the GMT. This way, you can play the animation and it will loop again once it is over.
 
+### After importing, if the animation doesn't have hands animated, then it might be using [[hand patterns | Modifying-Animation-Patterns]]
+
 ***
 
 ## Importing a CMT file
