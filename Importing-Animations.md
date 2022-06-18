@@ -2,7 +2,7 @@ This article explains how to import Yakuza animations to Blender.
 
 ***
 
-## Before Importing
+## Before importing
 Before importing GMTs, you should make sure you have a compatible armature in the scene. The armature should have the same bone names and hierarchy as the GMT animation you're importing.
 
 For that, you should use the [Yakuza GMD Blender addon](https://github.com/theturboturnip/yk_gmd_io/releases) and import a GMD model. The model you import should be from the same game as the GMT you want to import. Otherwise, there might be some issues with bone names/hierarchy that might break the animation.
