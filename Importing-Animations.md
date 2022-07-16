@@ -14,7 +14,7 @@ Don't worry, if you want to use a GMT with another kind of armature, you can [[r
 ***
 
 ## Importing a GMT file
-The import dialog can be found in the File menu in Blender: `File -> Import -> Yakuza Animation (.gmt/.cmt)`
+The import dialog can be found in the File menu in Blender: `File -> Import -> Yakuza Animation (.gmt/.cmt/.ifa)`
 
 After opening the dialog, browse for the GMT file you want to import and select it. Next, you should check the Import Options on the right side of the dialog, and change them according to the GMT you're importing:
 
@@ -44,3 +44,8 @@ Note that, after importing the GMT, the current scene frame will be reset to the
 This addon can also import CMT files, with some limitations. CMT is the format for camera animation. In order to import a CMT file, all you have to do is open the import dialog (same step as with GMTs) and select a CMT file. The import options do not matter at all for CMTs.
 
 After importing, the animation will applied on the camera in the scene. You should make sure a camera object exists in the scene before importing CMTs.
+
+***
+
+## Importing an IFA file
+IFA files contain facial poses for Yakuza 3-5. They can be imported as well. The importing process is similar to importing GMTs, but you only need to care about the **Target Armature** in the importer options. Other options are irrelevant.
