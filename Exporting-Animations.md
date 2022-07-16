@@ -70,6 +70,8 @@ Here's how the option works: If **Export Camera Data Keyframes** is enabled, the
 
 The reason why this option is enabled by default is that while animating the camera, it is easier to insert a keyframe from the camera data property instead of the action channel. So if you insert it like that, you can still export the CMT properly, if you do not have a second channel in the CMT action.
 
+Note that **Depth of Field** can only be exported as **Focus distance**. If you set an object in the scene as the focus point, DOF will not be exported properly.
+
 ***
 
 ## Exporting a facial pose to IFA
