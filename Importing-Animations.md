@@ -43,6 +43,8 @@ Note that, after importing the GMT, the current scene frame will be reset to the
 ## Importing a CMT file
 This addon can also import CMT files, with some limitations. CMT is the format for camera animation. In order to import a CMT file, all you have to do is open the import dialog (same step as with GMTs) and select a CMT file. The import options do not matter at all for CMTs.
 
+Keep in mind that if supported, Depth of Field (DOF) will be enabled for CMTs. Only Kenzan CMTs do not support it, although Old Engine games might *not* be using DOF in the game. Therefore, if you switch to Render mode in Blender and the DOF does not look correct, you should disable it. For Dragon Engine games, the DOF looks similar to in-game, so you should keep it enabled.
+
 After importing, the animation will applied on the camera in the scene. You should make sure a camera object exists in the scene before importing CMTs.
 
 ***
