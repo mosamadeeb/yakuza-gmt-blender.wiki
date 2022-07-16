@@ -3,6 +3,7 @@ This article explains all the options that can be changed in the addon.
 ***
 
 ## Importer Options
+Note that these options are only relevant when importing a GMT. These are not used when importing a CMT or IFA.
 
 ![image](https://user-images.githubusercontent.com/52977072/174430114-1c715b26-03f6-40fc-8b5e-133f82bfa182.png)
 
@@ -17,6 +18,17 @@ These are the option descriptions you can see in Blender when hovering over an o
 ***
 
 ## Exporter Options
+
+### Export Format
+The **Export Format** should be selected before modifying the options.
+
+![image](https://user-images.githubusercontent.com/52977072/179353745-46659e86-8209-42c4-8c9b-824e0872f896.png)
+
+You can export to GMT, CMT, or IFA.
+
+![image](https://user-images.githubusercontent.com/52977072/179353748-320cd7e2-c448-41b2-aa8e-cbf4ae4e39dd.png)
+
+### GMT Export Options
 
 ![image](https://user-images.githubusercontent.com/52977072/174448260-33dc0a85-9305-4c3f-b1f5-b8a588d566d6.png)
 
@@ -37,6 +49,25 @@ These are the option descriptions you can see in Blender when hovering over an o
 - **Split Vector**: Splits `vector_c_n` animation from `center_c_n`, to more closely match game behavior. Will clear existing `vector_c_n` animation from the action. Does not affect Y3-5 animations.
 
 - **Is Auth/Hact**: Specify the animation's origin. If this is enabled, then the animation should be from `hact.par` or `auth` folder. Otherwise, it will be treated as being from `motion` folder. Needed for proper vector splitting for Y0/K1. Does not affect Y3-Y5 or DE. Does not affect anything if **Split Vector** is disabled.
+
+### CMT Export Options
+
+![image](https://user-images.githubusercontent.com/52977072/179354089-fc23ed8f-739a-4064-be55-9f7c841d859a.png)
+
+These are the option descriptions you can see in Blender when hovering over an option:
+
+- **Action**: The action to be exported.
+
+- **Armature**: The camera object which the action will use as a base.
+
+- **Game Preset**: Target game which the exported CMT will be used in. Available options:
+
+![image](https://user-images.githubusercontent.com/52977072/179355309-ec0f0889-bf19-4462-9eea-02559c248455.png)
+
+- **Export Camera Data Keyframes**: If enabled, will export keyframes animated in the camera object if they exist. Otherwise, will export the keyframes from the action only. If this option is enabled and both channels exist, an error will occur. To fix it, one of the channels should be deleted.
+
+### IFA Export Options
+Refer to **GMT Export Options**. Only **Action** and **Armature** options are available.
 
 ***
 
