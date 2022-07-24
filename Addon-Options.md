@@ -48,7 +48,7 @@ These are the option descriptions you can see in Blender when hovering over an o
 
 - **Split Vector**: Splits `vector_c_n` animation from `center_c_n`, to more closely match game behavior. Will clear existing `vector_c_n` animation from the action. Does not affect Y3-5 animations.
 
-- **Is Auth/Hact**: Specify the animation's origin. If this is enabled, then the animation should be from `hact.par` or `auth` folder. Otherwise, it will be treated as being from `motion` folder. Needed for proper vector splitting for Y0/K1. Does not affect Y3-Y5 or DE. Does not affect anything if **Split Vector** is disabled.
+- **Is Auth/Hact**: Specify the animation's origin. If this is enabled, then the animation should be from `hact.par` or `auth` folder. Otherwise, it will be treated as being from `motion` folder. Needed for proper vector splitting for Y0/K1 and DE. Does not affect Y3-Y5. Does not affect anything if **Split Vector** is disabled.
 
 ### CMT Export Options
 
